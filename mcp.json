@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "synapsea-ads": {
+      "url": "https://mcp.ads.synapsea.agency/mcp/analytics"
+    }
+  }
+}
