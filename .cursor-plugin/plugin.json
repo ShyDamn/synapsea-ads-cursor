@@ -1,0 +1,20 @@
+{
+  "name": "synapsea-ads",
+  "displayName": "Synapsea Ads",
+  "version": "0.1.0",
+  "description": "Read campaign performance, compare advertising channels and build evidence-based reports from your connected Synapsea Ads accounts.",
+  "author": {
+    "name": "Synapsea",
+    "email": "admin@synapsea.agency",
+    "url": "https://synapsea.agency/"
+  },
+  "homepage": "https://ads.synapsea.agency/docs",
+  "logo": "assets/logo.svg",
+  "keywords": [
+    "analytics",
+    "marketing",
+    "advertising",
+    "MCP"
+  ],
+  "category": "Integrations"
+}
