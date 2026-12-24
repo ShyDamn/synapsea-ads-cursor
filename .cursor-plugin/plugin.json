@@ -16,5 +16,6 @@
     "advertising",
     "MCP"
   ],
-  "category": "Integrations"
+  "category": "Integrations",
+  "mcpServers": "./mcp.json"
 }
